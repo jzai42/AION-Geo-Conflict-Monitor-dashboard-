@@ -65,13 +65,14 @@ export interface DashboardData {
 }
 
 export const DATA_ZH: DashboardData = {
-  date: "2026-12-02",
-  version: "v2.270",
+  date: "2026-12-03",
+  version: "v2.271",
   riskScore: 68,
+  change: "none",
   keyStats: [
     {
       label: "冲突天数",
-      value: "D277",
+      value: "D278",
       unit: "2月28日起",
       color: "#ff851b"
     },
@@ -83,7 +84,7 @@ export const DATA_ZH: DashboardData = {
     },
     {
       label: "油价",
-      value: "WTI $86.03–$87.43 · Brent $91.75–$93.11",
+      value: "WTI $85.21–$87.54 · Brent $90.85–$93.02",
       unit: "参考",
       color: "#ff4136",
       layout: "unitPrimary"
@@ -101,7 +102,7 @@ export const DATA_ZH: DashboardData = {
       score: 4,
       prev: 4,
       weight: 0.2,
-      description: "美军与伊朗在霍尔木兹海峡爆发战术性交火，美军战机先发制人摧毁伊朗布雷无人艇。",
+      description: "美军定点空袭伊朗沿海发射阵地，沙特拦截胡塞巡航导弹，区域交火维持高位烈度。",
       status: "FAST",
       sourceVerification: "confirmed"
     },
@@ -110,7 +111,7 @@ export const DATA_ZH: DashboardData = {
       score: 3,
       prev: 3,
       weight: 0.2,
-      description: "水雷威胁与封锁拦截并存，海峡通航处于受限与美军护航许可状态。",
+      description: "海峡通航维持限制与指定路线通行，油轮触雷事件加剧未授权航道通航风险。",
       status: "FAST",
       sourceVerification: "confirmed"
     },
@@ -119,7 +120,7 @@ export const DATA_ZH: DashboardData = {
       score: 3,
       prev: 3,
       weight: 0.2,
-      description: "原油基准价格维持在85–100美元区间，地缘溢价与现货供给预期交织振荡。",
+      description: "基准油价主体运行于 $85–100 偏强区间，航运风险溢价与美国原油商业累库形成拉锯。",
       status: "FAST",
       sourceVerification: "confirmed"
     },
@@ -128,7 +129,7 @@ export const DATA_ZH: DashboardData = {
       score: 3,
       prev: 3,
       weight: 0.2,
-      description: "美军双航母打击群常态化部署，直接执行战区巡逻与港口封锁拦截行动。",
+      description: "美军一线部署直接执行护航与对地压制，多国海军参与外围拦截制裁。",
       status: "FAST",
       sourceVerification: "confirmed"
     },
@@ -137,53 +138,9 @@ export const DATA_ZH: DashboardData = {
       score: 4,
       prev: 4,
       weight: 0.2,
-      description: "双边官方无直接谈判渠道，区域第三方外交穿梭未能促成实质性降级框架。",
+      description: "伊朗誓言打破海上封锁，美国持续实施经济扼杀，双边立场对立导致外交进展停滞。",
       status: "FAST",
       sourceVerification: "confirmed"
-    }
-  ],
-  events: [
-    {
-      id: "EVT-01",
-      title: "美军CENTCOM空袭摧毁伊朗布雷无人艇",
-      description: "美国中央司令部发表声明并公开录像，证实美军军机在霍尔木兹海峡摧毁一艘正准备布设水雷的伊朗革命卫队无人艇。",
-      verification: "confirmed",
-      timestamp: "2026-11-30 18:30 UTC",
-      significance: "",
-      highlight: true,
-      critical: true
-    },
-    {
-      id: "EVT-02",
-      title: "伊朗军方称多艘商船偏离许可航线触雷",
-      description: "伊朗革命卫队海军发布公报称两艘油轮在海峡南部触雷起火，警告商船不得依赖美军护航走未获通报航线。",
-      verification: "partial",
-      timestamp: "2026-12-01 14:15 UTC",
-      significance: ""
-    },
-    {
-      id: "EVT-03",
-      title: "美军通报对伊港口海上封锁执行进展",
-      description: "美军中央司令部通报已累计迫使158艘违规商船改道，并迫停第6艘试图突破封锁的船只，执行效率保持稳定。",
-      verification: "confirmed",
-      timestamp: "2026-12-01 09:00 UTC",
-      significance: ""
-    },
-    {
-      id: "EVT-04",
-      title: "原油基准区间维持高位盘整震荡",
-      description: "WTI在86–87美元、Brent在91–93美元区间窄幅运行，中东出口维系与海峡航运摩擦形成双向对冲。",
-      verification: "confirmed",
-      timestamp: "2026-12-02 06:00 UTC",
-      significance: ""
-    },
-    {
-      id: "EVT-05",
-      title: "土耳其与海湾国家推进穿梭外交斡旋",
-      description: "区域安全官员积极与华盛顿及德黑兰展开密集电话外交，防止海上交火向陆上关键能源基础设施蔓延。",
-      verification: "confirmed",
-      timestamp: "2026-12-01 20:00 UTC",
-      significance: ""
     }
   ],
   warPhase: {
@@ -192,9 +149,9 @@ export const DATA_ZH: DashboardData = {
     title: "美伊地缘风险监测",
     subTitle: "基于公开报道综合研判",
     points: [
-      "美军精准猎杀伊朗布雷载具，压制海峡水雷战外溢",
-      "伊朗采取非对称威胁与法律战反制美军港口封锁",
-      "商业航运在护航体制下维持低速运转，油价维持震荡"
+      "美军针对伊朗沿岸导弹阵地的空袭频次提升，遏制其封锁能力。",
+      "海峡南部水雷袭船事件再起，非许可航线商业通航面临直接毁伤。",
+      "大国原油商业累库抑制现货冲顶，但地缘溢价支撑油价居高不下。"
     ],
     note: "监测用途，不构成投资建议。"
   },
@@ -205,8 +162,8 @@ export const DATA_ZH: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "变化：美军军机在霍尔木兹海峡实施先发制人精确打击，击毁伊朗布雷无人艇。",
-        "延续：美军双航母战斗群与伊朗导弹部队维持跨海峡高压戒备。"
+        "变化：美军增加对格什姆岛及海峡沿线伊朗雷达与巡航导弹发射阵地的防空压制打击。",
+        "延续：也门胡塞武装对沙特重要设施的远程导弹袭扰仍在持续，遭区域防空系统拦截。"
       ]
     },
     {
@@ -215,8 +172,8 @@ export const DATA_ZH: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "变化：伊朗宣称油轮触雷推升航运保费，部分中小型船东暂停夜间穿行。",
-        "延续：美军维持主要国际航道排雷巡逻，海峡通行受限但未中断。"
+        "变化：海峡南部通报油轮触雷起火，伊朗革命卫队警告未获准航道面临极高风险。",
+        "延续：海峡日通行船只数量受限于指定路线及护航编队，总体流量较正常水平严重缩减。"
       ]
     },
     {
@@ -225,8 +182,8 @@ export const DATA_ZH: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "变化：原油地缘溢价与海湾主要产油国出货能力形成相互制约，油价盘整。",
-        "延续：WTI与Brent主力价格带稳固运行于85–100美元区间。"
+        "变化：美国EIA商业原油库存周度增加330万桶，暂时缓解了海峡冲突引发的供给恐慌。",
+        "延续：WTI和Brent处于85至100美元区间震荡，市场持续消化高额战险保费成本。"
       ]
     },
     {
@@ -235,26 +192,57 @@ export const DATA_ZH: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "变化：伊朗军方警告将反制美军封锁行动，美方继续强化涉伊航运制裁清单。",
-        "延续：双方均未表现出无条件停火意愿，正式和谈窗口处于冻结状态。"
+        "变化：伊朗议长公开强调具备打破美军海上封锁方案，暗示将反制升级。",
+        "延续：美方坚称极限施压正削弱伊朗经济基础，双方缺乏重启正式外交和谈意愿。"
       ]
     }
   ],
   coreContradiction: {
     political: [
-      "美方要求确立霍尔木兹无条件自由航行与全面遏制伊朗出口",
-      "德黑兰坚持将航行安全许可与解除经济封锁深度捆绑"
+      "伊朗要求解除封锁与停止空袭以作为和谈前置条件。",
+      "美方坚持维持海上封锁与经济制裁直至伊朗完全停止对外代理人网络支持。"
     ],
     military: [
-      "美军前沿巡航护航与先发制人排雷打击",
-      "伊朗革命卫队依托无人艇与水雷网络展开非对称反封锁"
+      "美军前沿海空巡航打击与伊朗岸基非对称导弹/无人机阵地的常态化压制博弈。",
+      "霍尔木兹海峡事实控制权争夺与未获授权商业油轮航行安全的摩擦。"
     ]
   },
-  scoreTrend: [
+  events: [
     {
-      date: "11-27",
-      score: 72
+      id: "EVT-01",
+      title: "霍尔木兹海峡油轮触雷起火",
+      description: "伊朗伊斯兰革命卫队海军通报一艘油轮在霍尔木兹海峡南部非许可航线触雷起火，警告过境商船服从统一航路调度。",
+      verification: "confirmed",
+      timestamp: "2026-12-03T14:05:00Z",
+      significance: "",
+      highlight: true
     },
+    {
+      id: "EVT-02",
+      title: "美军空袭海峡沿岸伊朗导弹发射基地",
+      description: "美军防务官员披露，美军近期频繁打击霍尔木兹海峡沿岸及格什姆岛的伊朗防空与反舰巡航导弹发射点。",
+      verification: "confirmed",
+      timestamp: "2026-12-03T11:30:00Z",
+      significance: ""
+    },
+    {
+      id: "EVT-03",
+      title: "利雅得上空拦截胡塞巡航导弹",
+      description: "沙特防空部队在利雅得拦截也门胡塞武装巡航导弹，坠落碎片导致办公建筑受损，美使团发出安全警报。",
+      verification: "confirmed",
+      timestamp: "2026-12-03T09:15:00Z",
+      significance: ""
+    },
+    {
+      id: "EVT-04",
+      title: "EIA公布原油商业库存超预期累库",
+      description: "美国能源信息署公布全美商业原油库存上升330万桶，抵消了部分霍尔木兹海峡袭船引发的盘中涨幅。",
+      verification: "confirmed",
+      timestamp: "2026-12-03T08:00:00Z",
+      significance: ""
+    }
+  ],
+  scoreTrend: [
     {
       date: "11-28",
       score: 68
@@ -269,26 +257,30 @@ export const DATA_ZH: DashboardData = {
     },
     {
       date: "12-02",
+      score: 68
+    },
+    {
+      date: "12-03",
       score: 68,
       active: true
     }
   ],
-  keyChange: "美军精准打击伊朗布雷无人艇遏制水雷战升级，油价与航运局势维持高位胶着",
-  change: "none",
-  investmentSignal: "→ 维持大宗与能源资产防御性对冲配置，防范霍尔木兹海峡封锁博弈外溢风险。",
+  keyChange: "美军扩大海峡沿线压制空袭，霍尔木兹再现油轮触雷，商业累库抵消现货冲击，局势维持高压对峙。",
+  investmentSignal: "→ 维持对冲配置与大宗能源防御敞口，警惕霍尔木兹航运溢价与封锁摩擦反复冲击风险资产。",
   prevRiskScore: 68,
   webSources: [],
   webSearchQueries: []
 };
 
 export const DATA_EN: DashboardData = {
-  date: "2026-12-02",
-  version: "v2.270",
+  date: "2026-12-03",
+  version: "v2.271",
   riskScore: 68,
+  change: "none",
   keyStats: [
     {
       label: "Conflict Days",
-      value: "D277",
+      value: "D278",
       unit: "Since Feb 28",
       color: "#ff851b"
     },
@@ -300,15 +292,15 @@ export const DATA_EN: DashboardData = {
     },
     {
       label: "Oil",
-      value: "WTI $86.03–$87.43 · Brent $91.75–$93.11",
+      value: "WTI $85.21–$87.54 · Brent $90.85–$93.02",
       unit: "Ref.",
       color: "#ff4136",
       layout: "unitPrimary"
     },
     {
       label: "Hormuz",
-      value: "Severely Restricted",
-      unit: "Transit Status",
+      value: "Severe Disruption",
+      unit: "Status",
       color: "#ffdc00"
     }
   ],
@@ -318,7 +310,7 @@ export const DATA_EN: DashboardData = {
       score: 4,
       prev: 4,
       weight: 0.2,
-      description: "Tactical skirmishes continue as US forces preemptively destroy an Iranian mine-laying drone vessel in the Strait of Hormuz.",
+      description: "U.S. forces conduct routine preemptive strikes on Iranian coastal missile batteries while Saudi forces intercept Houthi cruise missiles.",
       status: "FAST",
       sourceVerification: "confirmed"
     },
@@ -327,7 +319,7 @@ export const DATA_EN: DashboardData = {
       score: 3,
       prev: 3,
       weight: 0.2,
-      description: "Commercial navigation operates under US-escorted conditional transit while naval mine threats suppress transit volume to 50%–90%.",
+      description: "Strait operations remain restricted under designated routes and military escort, with new mine incidents on unapproved southern routes.",
       status: "FAST",
       sourceVerification: "confirmed"
     },
@@ -336,7 +328,7 @@ export const DATA_EN: DashboardData = {
       score: 3,
       prev: 3,
       weight: 0.2,
-      description: "Crude benchmarks hold steady within the $85–$100/bbl band amid offsetting forces of geopolitical risk and ongoing export flows.",
+      description: "Crude benchmarks oscillate within the $85–$100 range, balanced between geopolitical risk premiums and rising U.S. commercial stockpiles.",
       status: "FAST",
       sourceVerification: "confirmed"
     },
@@ -345,7 +337,7 @@ export const DATA_EN: DashboardData = {
       score: 3,
       prev: 3,
       weight: 0.2,
-      description: "US maintains direct military blockade enforcement and two-carrier presence in the Persian Gulf and Gulf of Oman.",
+      description: "U.S. maintains combat naval and aerial operations while European forces enforce maritime sanctions interdictions.",
       status: "FAST",
       sourceVerification: "confirmed"
     },
@@ -354,53 +346,9 @@ export const DATA_EN: DashboardData = {
       score: 4,
       prev: 4,
       weight: 0.2,
-      description: "Direct negotiation channels remain frozen as both capitals trade warnings; regional mediation lacks institutional breakthroughs.",
+      description: "Iranian leadership pledges to break naval blockade while Washington deepens economic pressure, leaving diplomatic paths stalled.",
       status: "FAST",
       sourceVerification: "confirmed"
-    }
-  ],
-  events: [
-    {
-      id: "EVT-01",
-      title: "US CENTCOM Airstrike Destroys Iranian Mine-Laying USV",
-      description: "US Central Command confirmed a precision strike destroyed an IRGC unmanned surface vessel before it could lay naval mines in the Strait of Hormuz.",
-      verification: "confirmed",
-      timestamp: "2026-11-30 18:30 UTC",
-      significance: "",
-      highlight: true,
-      critical: true
-    },
-    {
-      id: "EVT-02",
-      title: "IRGC Claims Commercial Tankers Struck Mines",
-      description: "Iran's Revolutionary Guards claimed two tankers hit mines off Musandam Peninsula after using unapproved transit corridors with US cover.",
-      verification: "partial",
-      timestamp: "2026-12-01 14:15 UTC",
-      significance: ""
-    },
-    {
-      id: "EVT-03",
-      title: "US Military Reports Blockade Enforcement Metrics",
-      description: "CENTCOM reported interdicting a 6th vessel attempting to breach the Iranian blockade while over 158 merchant ships complied with rerouting orders.",
-      verification: "confirmed",
-      timestamp: "2026-12-01 09:00 UTC",
-      significance: ""
-    },
-    {
-      id: "EVT-04",
-      title: "Crude Benchmarks Consolidate in High-$80s to Low-$90s",
-      description: "WTI traded near $86–$87 while Brent settled near $92–$93, reflecting balanced tension between Gulf tanker risks and steady export logistics.",
-      verification: "confirmed",
-      timestamp: "2026-12-02 06:00 UTC",
-      significance: ""
-    },
-    {
-      id: "EVT-05",
-      title: "Regional States Push Diplomatic Shuttle Talks",
-      description: "Diplomats from Turkey, Pakistan, and Gulf states engaged in intense phone consultations with Washington and Tehran to prevent wider conflict.",
-      verification: "confirmed",
-      timestamp: "2026-12-01 20:00 UTC",
-      significance: ""
     }
   ],
   warPhase: {
@@ -409,9 +357,9 @@ export const DATA_EN: DashboardData = {
     title: "US–Iran geo-risk snapshot",
     subTitle: "Synthesized from public sources",
     points: [
-      "US forces preemptively neutralize Iranian mine-laying attempts",
-      "Tehran leverages maritime harassment to counter US export blockade",
-      "Commercial transit continues at reduced velocity under escort protocols"
+      "U.S. forces stepped up precision strikes against coastal anti-ship missile infrastructure.",
+      "Renewed sea mine detonation incidents in Hormuz keep commercial transit risks elevated.",
+      "U.S. crude inventory builds temper supply fears, holding oil benchmarks in a stable high range."
     ],
     note: "For monitoring only; not investment advice."
   },
@@ -422,8 +370,8 @@ export const DATA_EN: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "Change: US military aircraft carried out a preemptive precision strike destroying an IRGC mine-laying drone.",
-        "Continue: US carrier strike groups and Iranian coastal missile batteries remain on high alert."
+        "Change: U.S. forces escalated air strikes on Iranian coastal radar and missile sites across Qeshm Island.",
+        "Continue: Houthi missile launches against Saudi infrastructure remain active, countered by regional air defenses."
       ]
     },
     {
@@ -432,8 +380,8 @@ export const DATA_EN: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "Change: Elevated mine risk narrative increases war-risk insurance premiums for unescorted vessels.",
-        "Continue: Strait transit continues under partial restrictions with US mine clearance patrols active."
+        "Change: IRGC Navy reported an unauthorized tanker struck a naval mine in southern transit waters.",
+        "Continue: Strait transits continue along tightly controlled routes under military escorts and permit systems."
       ]
     },
     {
@@ -442,8 +390,8 @@ export const DATA_EN: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "Change: Crude prices trade sideways as geopolitical risk premium offsets ongoing regional exports.",
-        "Continue: WTI and Brent remain firmly anchored within the $85–$100/bbl intermediate risk band."
+        "Change: U.S. commercial crude stocks rose by 3.3 million barrels, cushioning broader Middle East supply risks.",
+        "Continue: Benchmark prices remain supported between $85 and $100 per barrel by lingering war risk premiums."
       ]
     },
     {
@@ -452,26 +400,57 @@ export const DATA_EN: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "Change: Iranian officials warn of asymmetric retaliation against US assets as Washington broadens shipping sanctions.",
-        "Continue: Both sides reject unconditional concessions, keeping formal peace talks suspended."
+        "Change: Iranian parliamentary leadership formally threatened countermeasures to break the naval blockade.",
+        "Continue: Washington maintains sanctions pressure while constructive diplomatic backchannels remain absent."
       ]
     }
   ],
   coreContradiction: {
     political: [
-      "US insists on unhindered navigation and suppression of illicit Iranian oil revenue",
-      "Iran demands lifting of maritime economic blockade as a prerequisite for chokepoint security"
+      "Tehran demands an immediate lifting of naval blockades and cessation of strikes prior to talks.",
+      "Washington demands a complete halt to Iranian proxy warfare and verifiable nuclear stand-down."
     ],
     military: [
-      "US carrier battle groups executing active mine neutralization and blockade patrols",
-      "IRGC naval units conducting asymmetric mine laying and harassment operations"
+      "U.S. maritime strike patrols confronting Iranian asymmetric coastal missile and mine capabilities.",
+      "Strait transit security contested between naval escorts and irregular naval mine threats."
     ]
   },
-  scoreTrend: [
+  events: [
     {
-      date: "11-27",
-      score: 72
+      id: "EVT-01",
+      title: "Tanker Catches Fire from Sea Mine in Hormuz",
+      description: "IRGC naval units reported a tanker caught fire after detonating a sea mine in an unauthorized southern channel of the Strait of Hormuz.",
+      verification: "confirmed",
+      timestamp: "2026-12-03T14:05:00Z",
+      significance: "",
+      highlight: true
     },
+    {
+      id: "EVT-02",
+      title: "U.S. Strikes Iranian Coastal Launch Sites",
+      description: "U.S. defense officials confirmed recurrent strikes targeting air defense and cruise missile installations along the Strait of Hormuz.",
+      verification: "confirmed",
+      timestamp: "2026-12-03T11:30:00Z",
+      significance: ""
+    },
+    {
+      id: "EVT-03",
+      title: "Houthi Cruise Missile Intercepted over Riyadh",
+      description: "Saudi air defense systems intercepted a cruise missile fired toward Riyadh, with falling debris causing localized damage and light injuries.",
+      verification: "confirmed",
+      timestamp: "2026-12-03T09:15:00Z",
+      significance: ""
+    },
+    {
+      id: "EVT-04",
+      title: "EIA Reports Build in Commercial Crude Inventories",
+      description: "U.S. EIA reported a 3.3M barrel rise in commercial crude stockpiles, containing intraday gains driven by Gulf shipping hazards.",
+      verification: "confirmed",
+      timestamp: "2026-12-03T08:00:00Z",
+      significance: ""
+    }
+  ],
+  scoreTrend: [
     {
       date: "11-28",
       score: 68
@@ -486,13 +465,16 @@ export const DATA_EN: DashboardData = {
     },
     {
       date: "12-02",
+      score: 68
+    },
+    {
+      date: "12-03",
       score: 68,
       active: true
     }
   ],
-  keyChange: "US strike on Iranian mine-laying drone checks maritime escalation as crude and transit remain sticky",
-  change: "none",
-  investmentSignal: "→ Maintain defensive hedging in energy and commodity assets against spillovers from Hormuz blockade friction.",
+  keyChange: "U.S. stepped up counter-missile strikes along Hormuz as sea mine risks and inventory builds keep regional tensions locked in a high plateau.",
+  investmentSignal: "→ Maintain defensive allocations in energy and commodities hedges while monitoring maritime volatility.",
   prevRiskScore: 68,
   webSources: [],
   webSearchQueries: []
@@ -503,7 +485,7 @@ export const TRANSLATIONS = {
     title: "AION 地缘冲突监测系统",
     realtime: "实时",
     phaseTransition: "阶段过渡",
-    node406: "12月2日节点",
+    node406: "12月3日节点",
     riskScoreTitle: "地 缘 冲 突\n风 险 评 分",
     weightedScore: "加 权 评 分",
     vsPrev: "较上期",
@@ -537,16 +519,16 @@ export const TRANSLATIONS = {
     keyEvents: "关键事件",
     riskFactors: "风险因子",
     situationAnalysis: "态势分析",
-    systemInfo: "AION 智能分析系统 · 地缘冲突模块 v2.270 · Daily",
+    systemInfo: "AION 智能分析系统 · 地缘冲突模块 v2.271 · Daily",
     sources: "来源",
     searchCitations: "当日搜索引用（Google 接地）",
     searchQueriesUsed: "检索词",
     vs: "较",
-    bannerSignal: "综合评分 68（持平）：美军精准打击伊朗布雷无人艇遏制水雷战升级，油价与航运局势维持高位胶着",
-    bannerWarning: "→ 维持大宗与能源资产防御性对冲配置，防范霍尔木兹海峡封锁博弈外溢风险。",
-    deescalationIntent: "美方要求确立霍尔木兹无条件自由航行与全面遏制伊朗出口",
-    structuralRisk: "水雷威胁与封锁拦截并存，海峡通航处于受限与美军护航许可状态。",
-    contradictionNote: "美方要求确立霍尔木兹无条件自由航行与全面遏制伊朗出口；美军前沿巡航护航与先发制人排雷打击",
+    bannerSignal: "综合评分 68（持平）：美军扩大海峡沿线压制空袭，霍尔木兹再现油轮触雷，商业累库抵消现货冲击，局势维持高压对峙。",
+    bannerWarning: "→ 维持对冲配置与大宗能源防御敞口，警惕霍尔木兹航运溢价与封锁摩擦反复冲击风险资产。",
+    deescalationIntent: "伊朗要求解除封锁与停止空袭以作为和谈前置条件。",
+    structuralRisk: "海峡通航维持限制与指定路线通行，油轮触雷事件加剧未授权航道通航风险。",
+    contradictionNote: "伊朗要求解除封锁与停止空袭以作为和谈前置条件。；美军前沿海空巡航打击与伊朗岸基非对称导弹/无人机阵地的常态化压制博弈。",
     energyDeadline: "能源基础设施打击截止日",
     negotiationValidity: "谈判框架有效期",
     signalConfirmation: "此后信号方向才能确认",
@@ -554,7 +536,7 @@ export const TRANSLATIONS = {
     eventDetails: "详情",
     noEventDescription: "暂无详细说明。",
     conflictName: "美伊冲突",
-    dayCount: "第277天",
+    dayCount: "第278天",
     weightedFormula: "Σ (评分 × 权重)",
     compositeScore: "加 权 综 合 评 分"
   },
@@ -562,7 +544,7 @@ export const TRANSLATIONS = {
     title: "AION Geo-Conflict Monitor",
     realtime: "LIVE",
     phaseTransition: "Phase Transition",
-    node406: "Dec 2 Node",
+    node406: "Dec 3 Node",
     riskScoreTitle: "GEO-CONFLICT\nRISK SCORE",
     weightedScore: "WEIGHTED SCORE",
     vsPrev: "vs Prev",
@@ -596,16 +578,16 @@ export const TRANSLATIONS = {
     keyEvents: "Key Events",
     riskFactors: "Risk Factors",
     situationAnalysis: "Situation Analysis",
-    systemInfo: "AION Intelligence System · Geo-Conflict Module v2.270 · Daily",
+    systemInfo: "AION Intelligence System · Geo-Conflict Module v2.271 · Daily",
     sources: "Sources",
     searchCitations: "Grounding sources (Google Search)",
     searchQueriesUsed: "Queries used",
     vs: "vs",
-    bannerSignal: "Composite 68 (Flat): US strike on Iranian mine-laying drone checks maritime escalation as crude and transit remain sticky",
-    bannerWarning: "→ Maintain defensive hedging in energy and commodity assets against spillovers from Hormuz blockade friction.",
-    deescalationIntent: "US insists on unhindered navigation and suppression of illicit Iranian oil reve…",
-    structuralRisk: "Commercial navigation operates under US-escorted conditional transit while naval mine threats suppr…",
-    contradictionNote: "US insists on unhindered navigation and suppression of illicit Iranian oil revenue; US carrier battle groups executing active mine neutralization and blockade …",
+    bannerSignal: "Composite 68 (Flat): U.S. stepped up counter-missile strikes along Hormuz as sea mine risks and inventory builds keep regional tensions locked in a high plateau.",
+    bannerWarning: "→ Maintain defensive allocations in energy and commodities hedges while monitoring maritime volatility.",
+    deescalationIntent: "Tehran demands an immediate lifting of naval blockades and cessation of strikes…",
+    structuralRisk: "Strait operations remain restricted under designated routes and military escort, with new mine inci…",
+    contradictionNote: "Tehran demands an immediate lifting of naval blockades and cessation of strikes prior to talks.; U.S. maritime strike patrols confronting Iranian asymmetric co…",
     energyDeadline: "Energy infrastructure strike deadline",
     negotiationValidity: "Negotiation framework validity",
     signalConfirmation: "Signal direction confirmed thereafter",
@@ -613,7 +595,7 @@ export const TRANSLATIONS = {
     eventDetails: "Details",
     noEventDescription: "No detailed description available.",
     conflictName: "US-Iran Conflict",
-    dayCount: "Day 277",
+    dayCount: "Day 278",
     weightedFormula: "Σ (Score × Weight)",
     compositeScore: "WEIGHTED COMPOSITE SCORE"
   }
