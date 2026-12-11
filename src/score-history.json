@@ -1,15 +1,15 @@
 {
   "version": 2,
   "latest": {
-    "date": "2026-12-09",
-    "appVersion": "v2.277",
-    "riskScore": 70,
+    "date": "2026-12-10",
+    "appVersion": "v2.278",
+    "riskScore": 68,
     "prevRiskScore": 70,
-    "conflictDay": 284,
+    "conflictDay": 285,
     "factorScores": [
       4,
       4,
-      3,
+      2.5,
       3,
       3.5
     ],
@@ -22,20 +22,22 @@
       3,
       3.5
     ],
-    "finalRiskScore": 70,
-    "adjustmentReason": null,
+    "finalRiskScore": 68,
+    "adjustmentReason": "staleDays≥4 与 OpenAI 副审逐维均值",
     "oilQuality": {
       "publish": "live",
       "parseOk": true,
-      "combinedMid": 85.1825,
-      "combinedHigh": 88.22,
-      "midBand": 3,
+      "combinedMid": 84.875,
+      "combinedHigh": 89.53,
+      "midBand": 2,
       "highBand": 3,
       "oilDirection": "mid",
       "narrativeConflict": false,
       "hasOilSourceUrl": true,
-      "markdownMismatch": false,
-      "reasons": []
+      "markdownMismatch": true,
+      "reasons": [
+        "markdown-energy-score-mismatch: md=3 json=2.5"
+      ]
     },
     "oilPrice": {
       "provider": "yahoo-chart",
@@ -44,15 +46,15 @@
       "stale": false,
       "fromPrior": false,
       "fetchFailed": false,
-      "asOf": "2026-12-10T00:38:55.617Z",
-      "wti": 82.16,
-      "brent": 88.04,
-      "wtiLow": 82.14,
-      "wtiHigh": 82.38,
-      "brentLow": 87.99,
-      "brentHigh": 88.22,
-      "keyStatValue": "WTI $82.14–$82.38 · Brent $87.99–$88.22",
-      "updatedAt": "2026-12-10T00:42:44.340Z"
+      "asOf": "2026-12-11T03:05:43.996Z",
+      "wti": 80.18,
+      "brent": 88.42,
+      "wtiLow": 80.16,
+      "wtiHigh": 81.39,
+      "brentLow": 88.42,
+      "brentHigh": 89.53,
+      "keyStatValue": "WTI $80.16–$81.39 · Brent $88.42–$89.53",
+      "updatedAt": "2026-12-11T03:09:02.487Z"
     }
   },
   "lockedDates": [
@@ -68,10 +70,6 @@
     "2026-05-23"
   ],
   "history": [
-    {
-      "date": "2026-08-09",
-      "score": 70
-    },
     {
       "date": "2026-08-10",
       "score": 70
@@ -547,6 +545,10 @@
     {
       "date": "2026-12-09",
       "score": 70
+    },
+    {
+      "date": "2026-12-10",
+      "score": 68
     }
   ]
 }
