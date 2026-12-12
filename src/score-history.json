@@ -1,43 +1,41 @@
 {
   "version": 2,
   "latest": {
-    "date": "2026-12-10",
-    "appVersion": "v2.278",
-    "riskScore": 68,
-    "prevRiskScore": 70,
-    "conflictDay": 285,
+    "date": "2026-12-11",
+    "appVersion": "v2.279",
+    "riskScore": 66,
+    "prevRiskScore": 68,
+    "conflictDay": 286,
     "factorScores": [
       4,
       4,
-      2.5,
+      2,
       3,
       3.5
     ],
     "generationMode": "live",
-    "rawModelScore": 70,
+    "rawModelScore": 66,
     "rawModelFactors": [
       4,
       4,
-      3,
+      2,
       3,
       3.5
     ],
-    "finalRiskScore": 68,
-    "adjustmentReason": "staleDays≥4 与 OpenAI 副审逐维均值",
+    "finalRiskScore": 66,
+    "adjustmentReason": null,
     "oilQuality": {
       "publish": "live",
       "parseOk": true,
-      "combinedMid": 84.875,
-      "combinedHigh": 89.53,
+      "combinedMid": 81.6775,
+      "combinedHigh": 87.62,
       "midBand": 2,
       "highBand": 3,
       "oilDirection": "mid",
       "narrativeConflict": false,
       "hasOilSourceUrl": true,
-      "markdownMismatch": true,
-      "reasons": [
-        "markdown-energy-score-mismatch: md=3 json=2.5"
-      ]
+      "markdownMismatch": false,
+      "reasons": []
     },
     "oilPrice": {
       "provider": "yahoo-chart",
@@ -46,15 +44,15 @@
       "stale": false,
       "fromPrior": false,
       "fetchFailed": false,
-      "asOf": "2026-12-11T03:05:43.996Z",
-      "wti": 80.18,
-      "brent": 88.42,
-      "wtiLow": 80.16,
+      "asOf": "2026-12-12T03:03:40.801Z",
+      "wti": 76.95,
+      "brent": 82.74,
+      "wtiLow": 75.68,
       "wtiHigh": 81.39,
-      "brentLow": 88.42,
-      "brentHigh": 89.53,
-      "keyStatValue": "WTI $80.16–$81.39 · Brent $88.42–$89.53",
-      "updatedAt": "2026-12-11T03:09:02.487Z"
+      "brentLow": 82.02,
+      "brentHigh": 87.62,
+      "keyStatValue": "WTI $75.68–$81.39 · Brent $82.02–$87.62",
+      "updatedAt": "2026-12-12T03:07:00.635Z"
     }
   },
   "lockedDates": [
@@ -70,10 +68,6 @@
     "2026-05-23"
   ],
   "history": [
-    {
-      "date": "2026-08-10",
-      "score": 70
-    },
     {
       "date": "2026-08-11",
       "score": 74
@@ -549,6 +543,10 @@
     {
       "date": "2026-12-10",
       "score": 68
+    },
+    {
+      "date": "2026-12-11",
+      "score": 66
     }
   ]
 }
