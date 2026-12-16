@@ -2,8 +2,8 @@
   "version": 2,
   "latest": {
     "date": "2026-12-15",
-    "appVersion": "v2.282",
-    "riskScore": 66,
+    "appVersion": "v2.283",
+    "riskScore": 64,
     "prevRiskScore": 66,
     "conflictDay": 290,
     "factorScores": [
@@ -11,7 +11,7 @@
       4,
       2,
       3,
-      3.5
+      3
     ],
     "generationMode": "live",
     "rawModelScore": 66,
@@ -22,16 +22,16 @@
       3,
       3.5
     ],
-    "finalRiskScore": 66,
-    "adjustmentReason": null,
+    "finalRiskScore": 64,
+    "adjustmentReason": "staleDays≥4 与 OpenAI 副审逐维均值",
     "oilQuality": {
       "publish": "live",
       "parseOk": true,
-      "combinedMid": 81.0525,
-      "combinedHigh": 85.21,
+      "combinedMid": 79.2,
+      "combinedHigh": 82.56,
       "midBand": 2,
-      "highBand": 3,
-      "oilDirection": "mid",
+      "highBand": 2,
+      "oilDirection": "soft",
       "narrativeConflict": false,
       "hasOilSourceUrl": true,
       "markdownMismatch": false,
@@ -44,15 +44,15 @@
       "stale": false,
       "fromPrior": false,
       "fetchFailed": false,
-      "asOf": "2026-12-15T07:23:59.678Z",
-      "wti": 77.82,
-      "brent": 84.94,
-      "wtiLow": 76.91,
-      "wtiHigh": 78.05,
-      "brentLow": 84.04,
-      "brentHigh": 85.21,
-      "keyStatValue": "WTI $76.91–$78.05 · Brent $84.04–$85.21",
-      "updatedAt": "2026-12-15T07:27:17.757Z"
+      "asOf": "2026-12-16T04:40:19.312Z",
+      "wti": 76.6,
+      "brent": 82.46,
+      "wtiLow": 75.81,
+      "wtiHigh": 76.75,
+      "brentLow": 81.68,
+      "brentHigh": 82.56,
+      "keyStatValue": "WTI $75.81–$76.75 · Brent $81.68–$82.56",
+      "updatedAt": "2026-12-16T04:43:16.166Z"
     }
   },
   "lockedDates": [
@@ -546,7 +546,7 @@
     },
     {
       "date": "2026-12-15",
-      "score": 66
+      "score": 64
     }
   ]
 }
