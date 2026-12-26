@@ -1,11 +1,11 @@
 {
   "version": 2,
   "latest": {
-    "date": "2026-12-25",
-    "appVersion": "v2.294",
+    "date": "2026-12-26",
+    "appVersion": "v2.295",
     "riskScore": 66,
     "prevRiskScore": 66,
-    "conflictDay": 300,
+    "conflictDay": 301,
     "factorScores": [
       4,
       4,
@@ -44,7 +44,7 @@
       "stale": false,
       "fromPrior": false,
       "fetchFailed": false,
-      "asOf": "2026-12-25T17:06:16.121Z",
+      "asOf": "2026-12-26T16:02:52.471Z",
       "wti": 80.93,
       "brent": 88.22,
       "wtiLow": 80.24,
@@ -52,7 +52,7 @@
       "brentLow": 87.41,
       "brentHigh": 88.51,
       "keyStatValue": "WTI $80.24–$81.43 · Brent $87.41–$88.51",
-      "updatedAt": "2026-12-25T17:09:03.780Z"
+      "updatedAt": "2026-12-26T16:06:47.821Z"
     }
   },
   "lockedDates": [
@@ -68,10 +68,6 @@
     "2026-05-23"
   ],
   "history": [
-    {
-      "date": "2026-08-24",
-      "score": 78
-    },
     {
       "date": "2026-08-25",
       "score": 78
@@ -546,6 +542,10 @@
     },
     {
       "date": "2026-12-25",
+      "score": 66
+    },
+    {
+      "date": "2026-12-26",
       "score": 66
     }
   ]
