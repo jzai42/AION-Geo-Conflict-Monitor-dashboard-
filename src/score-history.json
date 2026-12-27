@@ -1,14 +1,14 @@
 {
   "version": 2,
   "latest": {
-    "date": "2026-12-26",
-    "appVersion": "v2.295",
-    "riskScore": 66,
+    "date": "2026-12-27",
+    "appVersion": "v2.296",
+    "riskScore": 62,
     "prevRiskScore": 66,
-    "conflictDay": 301,
+    "conflictDay": 302,
     "factorScores": [
       4,
-      4,
+      3,
       2.5,
       3,
       3
@@ -22,8 +22,8 @@
       3,
       3
     ],
-    "finalRiskScore": 66,
-    "adjustmentReason": null,
+    "finalRiskScore": 62,
+    "adjustmentReason": "staleDays≥4 与 OpenAI 副审逐维均值",
     "oilQuality": {
       "publish": "live",
       "parseOk": true,
@@ -44,15 +44,15 @@
       "stale": false,
       "fromPrior": false,
       "fetchFailed": false,
-      "asOf": "2026-12-26T16:02:52.471Z",
-      "wti": 80.93,
-      "brent": 88.22,
+      "asOf": "2026-12-27T16:49:48.344Z",
+      "wti": 80.63,
+      "brent": 87.94,
       "wtiLow": 80.24,
       "wtiHigh": 81.43,
       "brentLow": 87.41,
       "brentHigh": 88.51,
       "keyStatValue": "WTI $80.24–$81.43 · Brent $87.41–$88.51",
-      "updatedAt": "2026-12-26T16:06:47.821Z"
+      "updatedAt": "2026-12-27T16:53:32.633Z"
     }
   },
   "lockedDates": [
@@ -68,10 +68,6 @@
     "2026-05-23"
   ],
   "history": [
-    {
-      "date": "2026-08-25",
-      "score": 78
-    },
     {
       "date": "2026-08-26",
       "score": 78
@@ -547,6 +543,10 @@
     {
       "date": "2026-12-26",
       "score": 66
+    },
+    {
+      "date": "2026-12-27",
+      "score": 62
     }
   ]
 }
