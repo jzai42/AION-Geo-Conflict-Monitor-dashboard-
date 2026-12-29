@@ -1,11 +1,11 @@
 {
   "version": 2,
   "latest": {
-    "date": "2026-12-28",
-    "appVersion": "v2.297",
+    "date": "2026-12-29",
+    "appVersion": "v2.298",
     "riskScore": 62,
     "prevRiskScore": 62,
-    "conflictDay": 303,
+    "conflictDay": 304,
     "factorScores": [
       4,
       3,
@@ -27,8 +27,8 @@
     "oilQuality": {
       "publish": "live",
       "parseOk": true,
-      "combinedMid": 84.51750000000001,
-      "combinedHigh": 89.4,
+      "combinedMid": 84.1675,
+      "combinedHigh": 89.13,
       "midBand": 2,
       "highBand": 3,
       "oilDirection": "mid",
@@ -44,15 +44,15 @@
       "stale": false,
       "fromPrior": false,
       "fetchFailed": false,
-      "asOf": "2026-12-28T20:39:03.605Z",
-      "wti": 80.3,
-      "brent": 88.35,
-      "wtiLow": 79.35,
-      "wtiHigh": 82.18,
-      "brentLow": 87.14,
-      "brentHigh": 89.4,
-      "keyStatValue": "WTI $79.35–$82.18 · Brent $87.14–$89.40",
-      "updatedAt": "2026-12-28T20:42:28.065Z"
+      "asOf": "2026-12-29T17:45:37.166Z",
+      "wti": 79.31,
+      "brent": 87.59,
+      "wtiLow": 79.05,
+      "wtiHigh": 81.18,
+      "brentLow": 87.31,
+      "brentHigh": 89.13,
+      "keyStatValue": "WTI $79.05–$81.18 · Brent $87.31–$89.13",
+      "updatedAt": "2026-12-29T17:48:25.555Z"
     }
   },
   "lockedDates": [
@@ -68,10 +68,6 @@
     "2026-05-23"
   ],
   "history": [
-    {
-      "date": "2026-08-27",
-      "score": 76
-    },
     {
       "date": "2026-08-28",
       "score": 74
@@ -546,6 +542,10 @@
     },
     {
       "date": "2026-12-28",
+      "score": 62
+    },
+    {
+      "date": "2026-12-29",
       "score": 62
     }
   ]
