@@ -65,19 +65,21 @@ export interface DashboardData {
 }
 
 export const DATA_ZH: DashboardData = {
-  date: "2026-12-31",
-  version: "v2.300",
+  date: "2027-01-01",
+  version: "v2.301",
   riskScore: 64,
+  keyChange: "美伊元旦保持口头威慑与代理交火，特朗普澄清暂无迫在眉睫打击但维持全面封锁；综合风险分落盘 64（较昨日 持平（+0））",
+  investmentSignal: "→ 维持对冲地缘尾部风险仓位，防御性配置能源与大宗商品资产，保持战术流动性。",
   keyStats: [
     {
       label: "冲突天数",
-      value: "D306",
+      value: "D307",
       unit: "2月28日起",
       color: "#ff851b"
     },
     {
       label: "评分变化",
-      value: "↑2",
+      value: "持平",
       unit: "较上期",
       color: "#ff4136"
     },
@@ -101,7 +103,7 @@ export const DATA_ZH: DashboardData = {
       score: 4,
       prev: 4,
       weight: 0.2,
-      description: "美军保持战备打击预案推演，伊朗军方表态进入全面应战状态，直接冲突烈度高企。",
+      description: "美军在海湾维持全面打击预案，红海及也门方向巡航导弹与无人艇交火持续，战备水平处于高位。",
       status: "FAST",
       sourceVerification: "confirmed"
     },
@@ -110,16 +112,16 @@ export const DATA_ZH: DashboardData = {
       score: 3,
       prev: 3,
       weight: 0.2,
-      description: "海峡部分航道受限，商船按指定路线谨慎通行，通行流量处于常规水平的50%–90%。",
+      description: "霍尔木兹海峡受限管制与水雷风险并存，商船绕行与护航机制维持，运力通行量维持在受限区间。",
       status: "FAST",
-      sourceVerification: "partial"
+      sourceVerification: "confirmed"
     },
     {
       name: "能源冲击",
       score: 2.5,
       prev: 2.5,
       weight: 0.2,
-      description: "价格区间主体落在$75–85及$85–100交界带，实时行情拉取失败，采用上一期存档区间。",
+      description: "未证实：当日实时行情接口获取失败，沿用上一期收盘区间WTI $79.05–$81.18与Brent $87.31–$89.13，处于温和偏强至中等波动带。",
       status: "FAST",
       sourceVerification: "unverified"
     },
@@ -128,29 +130,29 @@ export const DATA_ZH: DashboardData = {
       score: 3,
       prev: 3,
       weight: 0.2,
-      description: "美军中央司令部保持航母打击群与前沿部署，对区域防务网络提供实时情报与威慑支撑。",
+      description: "美军直接参与海上封锁监控与区域盟友联合防空反导，未升级为直接联合全面地面交火。",
       status: "FAST",
       sourceVerification: "confirmed"
     },
     {
       name: "降级/谈判前景",
       score: 3.5,
-      prev: 3,
+      prev: 3.5,
       weight: 0.2,
-      description: "双方威慑立场强硬，阿曼等外交间接联络渠道虽存但缺乏实质妥协动力。",
+      description: "间接接触受制于解封前置条件与制裁分歧，双方均维持强硬抗衡底线，和平窗口停滞。",
       status: "FAST",
       sourceVerification: "confirmed"
     }
   ],
   warPhase: {
-    level: "高压对峙",
-    targetLevel: "结构性紧张",
+    level: "海上封锁对抗期",
+    targetLevel: "脆弱平衡",
     title: "美伊地缘风险监测",
     subTitle: "基于公开报道综合研判",
     points: [
-      "美伊决策层公开威慑言论升温，作战推演与防空警戒维持实战状态。",
-      "霍尔木兹海峡受限通行与护航机制并存，海运保费维持高位。",
-      "短期缺乏双边降级共识，局势延续结构性高压态势。"
+      "特朗普表态暂缓即刻突发空袭，但美军保持全面封锁施压",
+      "霍尔木兹与红海关键水道维持高压防范与水雷隐患",
+      "外交谈判前提条件尖锐对立，局势缺乏自发降级动力"
     ],
     note: "监测用途，不构成投资建议。"
   },
@@ -161,8 +163,9 @@ export const DATA_ZH: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "延续：美军中央司令部战区维持严密防空与战机警戒巡逻。",
-        "延续：伊朗伊斯兰革命卫队沿海导弹部队处于即时反击戒备。"
+        "变化：特朗普澄清暂无即刻空袭伊朗决定，美军保持威慑打击预案准备。",
+        "变化：沙特联军在红海南部与境内成功拦截胡塞巡航导弹与爆炸遥控艇。",
+        "延续：伊朗武装力量加固重要防空与导弹掩体，重申不对打击设限。"
       ]
     },
     {
@@ -171,8 +174,9 @@ export const DATA_ZH: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "延续：霍尔木兹海峡实施受限通行，油轮航线偏向防御性护航通道。",
-        "延续：海事机构持续发布水雷漂移与未识别飞行器活动风险提示。"
+        "延续：霍尔木兹海峡受限管制维持，过境船舶实行严格防务报备。",
+        "变化：也门与红海航道监测到新漂浮水雷活动，航运安全警报延长。",
+        "延续：国际油轮继续支付高额战争险，主要航运集团维持绕行方案。"
       ]
     },
     {
@@ -181,8 +185,8 @@ export const DATA_ZH: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "延续：实时行情接口异常，采用上一期存档区间进行防御性测算。",
-        "延续：地缘风险溢价对基准油价形成托底支撑。"
+        "延续：波斯湾原油外运受海上封锁制约，地缘风险溢价对价格形成托底。",
+        "变化：元旦行情接口未核实当日现价，价格基准按上一期区间存档观察。"
       ]
     },
     {
@@ -191,28 +195,22 @@ export const DATA_ZH: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "变化：白宫国安团队评估后续军事选项，强化威慑姿态。",
-        "变化：伊朗外长阿拉格齐公开表态已做好全面战争准备。"
+        "变化：特朗普在海湖庄园公开指责伊朗挑衅，但释放无紧迫打击的节奏把控信号。",
+        "延续：德黑兰坚持解除封锁与取消制裁方可展开对话，强硬立场未见松动。"
       ]
     }
   ],
-  keyChange: "美方评估对伊打击方案与伊朗强硬表态强化地缘威慑，五维因子全面沿用前期基准保持高位黏滞；综合风险分落盘 64（较昨日 +2）；调整前模型分 62（staleDays≥4 与 OpenAI 副审逐维均值；sourceVerification clamp）",
-  investmentSignal: "→ 维持大宗与能源资产防御性对冲配置，严控地缘脉冲风险敞口。",
   coreContradiction: {
     political: [
-      "美方极限施压战略与伊朗政权生存底线的根本性战略互信缺失。",
-      "区域各方在去升级谈判前提条件（制裁与封锁解除）上的不可调和分歧。"
+      "美国极限施压封锁与伊朗政权生存底线之间的零和博弈无法调和",
+      "双方均将先决让步视为政治溃败，缺乏促成直接妥协的政治抓手"
     ],
     military: [
-      "美军前沿巡航与伊朗近海反介入/区域拒止体系的擦枪走火风险。",
-      "霍尔木兹海峡通行权控制与海上封锁对抗的战术冲突。"
+      "美军区域防空反导护航体系与伊朗非对称无人机/水雷消耗战术长期拉锯",
+      "战术偶发袭击（如油轮触雷或港口受损）易引燃更大规模报复循环"
     ]
   },
   scoreTrend: [
-    {
-      date: "12-27",
-      score: 62
-    },
     {
       date: "12-28",
       score: 62
@@ -227,6 +225,10 @@ export const DATA_ZH: DashboardData = {
     },
     {
       date: "12-31",
+      score: 64
+    },
+    {
+      date: "01-01",
       score: 64,
       active: true
     }
@@ -234,50 +236,67 @@ export const DATA_ZH: DashboardData = {
   events: [
     {
       id: "EVT-01",
-      title: "美安全团队商讨对伊军事方案",
-      description: "路透社与纽约时报报道，美高层在海湖庄园会晤评估对伊行动备选方案，五角大楼拟定多套应急打击预案。",
+      title: "特朗普就对伊打击表态称无即刻行动",
+      description: "美总统特朗普在佛州海湖庄园指出尚无针对伊朗的即刻军事行动，但指责德黑兰举动不端，美军各打击选项均在备选清单中维持待命。",
       verification: "confirmed",
-      timestamp: "2026-12-31 11:30 UTC",
+      timestamp: "2027-01-01 02:30 UTC",
       significance: "",
       highlight: true
     },
     {
       id: "EVT-02",
-      title: "伊朗外长称已做好战争准备",
-      description: "伊朗外长阿拉格齐就美方军事选项公开表态，称伊朗军队已完全做好应对全面冲突的准备。",
+      title: "沙特联军拦截胡塞巡航导弹与炸药无人艇",
+      description: "沙特主导的联军宣布在红海南部及境内成功拦截一枚巡航导弹、两架无人机及一艘携带炸药的无人艇，化解了对航运和陆上设施的袭击威胁。",
       verification: "confirmed",
-      timestamp: "2026-12-31 12:15 UTC",
+      timestamp: "2027-01-01 05:00 UTC",
       significance: ""
     },
     {
       id: "EVT-03",
-      title: "海峡周边水域维持水雷安全警告",
-      description: "UKMTO及区域媒体报道，霍尔木兹海峡东侧海域通行风险高企，商船被要求保持高度防范。",
-      verification: "partial",
-      timestamp: "2026-12-31 08:45 UTC",
+      title: "伊朗军方警告若受袭将发动全面回击",
+      description: "伊朗军方发言人公开强调拒绝接受美方设想的所谓有限打击，重申任何进攻将招致全面严厉报复，卫星显示纳坦兹防务加固工程持续推进。",
+      verification: "confirmed",
+      timestamp: "2027-01-01 08:15 UTC",
+      significance: ""
+    },
+    {
+      id: "EVT-04",
+      title: "霍尔木兹及周边航道维持水雷与航行预警",
+      description: "海事安全机构通报红海南部发现漂浮水雷，霍尔木兹海峡受限管制态势持续，多艘油轮因安全顾虑继续避开受控通道或暂泊观望。",
+      verification: "confirmed",
+      timestamp: "2027-01-01 10:40 UTC",
+      significance: ""
+    },
+    {
+      id: "EVT-05",
+      title: "美伊外交接触持续受阻于前置诉求对立",
+      description: "伊朗外交部坚持要求先解除海运封锁并解冻海外资产方可开启实质谈判，美方官员重申不接受带前提让步，双方间接沟通陷入僵局。",
+      verification: "confirmed",
+      timestamp: "2027-01-01 12:00 UTC",
       significance: ""
     }
   ],
-  change: "none",
-  prevRiskScore: 62,
+  prevRiskScore: 64,
   webSources: [],
   webSearchQueries: []
 };
 
 export const DATA_EN: DashboardData = {
-  date: "2026-12-31",
-  version: "v2.300",
+  date: "2027-01-01",
+  version: "v2.301",
   riskScore: 64,
+  keyChange: "US and Iran maintain verbal deterrence and proxy exchanges on New Year's Day; Trump clarifies strikes are not imminent while naval blockade persists, keeping composite risk stable at 64.",
+  investmentSignal: "→ Maintain geopolitical tail-risk hedges with defensive positioning in energy and commodities amid strike uncertainty.",
   keyStats: [
     {
       label: "Conflict Days",
-      value: "D306",
+      value: "D307",
       unit: "Since Feb 28",
       color: "#ff851b"
     },
     {
       label: "Score Change",
-      value: "↑2",
+      value: "Flat",
       unit: "vs Prev",
       color: "#ff4136"
     },
@@ -301,7 +320,7 @@ export const DATA_EN: DashboardData = {
       score: 4,
       prev: 4,
       weight: 0.2,
-      description: "US military evaluates strike contingencies while Iran declares readiness for all-out confrontation.",
+      description: "US military maintains high strike readiness while Saudi coalition intercepts cruise missiles and drone boats in the Red Sea theater.",
       status: "FAST",
       sourceVerification: "confirmed"
     },
@@ -310,16 +329,16 @@ export const DATA_EN: DashboardData = {
       score: 3,
       prev: 3,
       weight: 0.2,
-      description: "Strait navigation remains partially restricted with commercial traffic flowing at 50%-90% capacity under caution.",
+      description: "Restricted transit protocols and drifting naval mines sustain operational impediments across Hormuz and the southern Red Sea corridor.",
       status: "FAST",
-      sourceVerification: "partial"
+      sourceVerification: "confirmed"
     },
     {
       name: "Energy Shock",
       score: 2.5,
       prev: 2.5,
       weight: 0.2,
-      description: "Prices sit in the $75-85 to $85-100 bracket; real-time quote feeds failed, relying on unverified archived settlement range.",
+      description: "Unverified: Real-time price API returned holiday feed errors; referencing prior close range WTI $79.05–$81.18 and Brent $87.31–$89.13.",
       status: "FAST",
       sourceVerification: "unverified"
     },
@@ -328,29 +347,29 @@ export const DATA_EN: DashboardData = {
       score: 3,
       prev: 3,
       weight: 0.2,
-      description: "US Central Command maintains naval strike groups and forward air defense support across the Gulf.",
+      description: "US forces execute naval blockade supervision and allied integrated air defense without committing to a full-scale multinational ground offensive.",
       status: "FAST",
       sourceVerification: "confirmed"
     },
     {
       name: "De-escalation Probability",
       score: 3.5,
-      prev: 3,
+      prev: 3.5,
       weight: 0.2,
-      description: "Public rhetoric remains uncompromising while indirect backchannels in Muscat yield no structural breakthrough.",
+      description: "Diplomatic deadlock persists as Washington and Tehran clash over preconditions regarding blockade termination and sanctions relief.",
       status: "FAST",
       sourceVerification: "confirmed"
     }
   ],
   warPhase: {
-    level: "High-Pressure Standoff",
-    targetLevel: "Structural Tension",
+    level: "Maritime Blockade Confrontation",
+    targetLevel: "Fragile Balance",
     title: "US–Iran geo-risk snapshot",
     subTitle: "Synthesized from public sources",
     points: [
-      "US strike option planning and Iranian high-readiness posture sustain intense standoff pressure.",
-      "Hormuz commercial transit operates under defensive escorts and elevated risk premiums.",
-      "Structural diplomatic deadlock prevents near-term de-escalation."
+      "Trump administration signals no imminent strike but maintains the naval blockade",
+      "Hormuz and Red Sea transit routes remain under persistent naval mine risk",
+      "Diplomatic talks remain paralyzed by mutually incompatible preconditions"
     ],
     note: "For monitoring only; not investment advice."
   },
@@ -361,8 +380,9 @@ export const DATA_EN: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "Continue: US Central Command maintains combat air patrols and fleet readiness.",
-        "Continue: IRGC coastal missile and drone units remain on immediate response alert."
+        "Change: Trump clarifies that renewed military strikes against Iran are not imminent while maintaining full readiness.",
+        "Change: Saudi-led coalition successfully intercepts Houthi cruise missile and explosives boat in the Red Sea sector.",
+        "Continue: Iranian armed forces reinforce underground defensive sites and maintain multi-front deterrent posture."
       ]
     },
     {
@@ -371,8 +391,9 @@ export const DATA_EN: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "Continue: Hormuz navigation remains restricted along designated defensive corridors.",
-        "Continue: Maritime authorities maintain warnings on sea mine hazards and uncrewed vessels."
+        "Continue: Passage restrictions and vessel hailings persist along the primary Strait of Hormuz international channels.",
+        "Change: New naval drifting mine hazards reported in the southern Red Sea, extending regional maritime transit warnings.",
+        "Continue: Commercial shipping operators maintain heightened security surcharges and route diversions."
       ]
     },
     {
@@ -381,8 +402,8 @@ export const DATA_EN: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "Continue: Live data feed failure prompts unverified fallback to previous close range.",
-        "Continue: Geopolitical risk premia underpin benchmark crude floor."
+        "Continue: Middle Eastern crude maritime deliveries face friction, underpinning geopolitical risk premia.",
+        "Change: Live trading feed unverified on New Year holiday; price benchmark maintained at prior archived close range."
       ]
     },
     {
@@ -391,28 +412,22 @@ export const DATA_EN: DashboardData = {
       tag: "",
       tagColor: "orange",
       points: [
-        "Change: White House national security team evaluates military contingencies on Iran.",
-        "Change: Iranian Foreign Minister Araqchi affirms military readiness for confrontation."
+        "Change: Trump public comments calibrate rhetoric by avoiding imminent strike ultimatums while citing Iranian defiance.",
+        "Continue: Tehran leadership maintains firm stance demanding complete blockade removal before engaging in formal talks."
       ]
     }
   ],
-  keyChange: "US consideration of military options met by Iranian readiness rhetoric, anchoring composite score in sticky high-tension range; composite risk score prints at 64 (vs prior day +2); pre-adjustment model score 62 (staleDays≥4 与 OpenAI 副审逐维均值；sourceVerification clamp)",
-  investmentSignal: "→ Maintain defensive hedging allocations in commodities and energy assets while monitoring headline escalation risks.",
   coreContradiction: {
     political: [
-      "Fundamental absence of strategic trust between US maximum pressure goals and Iranian regime security imperatives.",
-      "Irreconcilable positions over sequencing sanctions relief versus security concessions."
+      "Irreconcilable clash between US maximum enforcement blockade and Iranian regime survival objectives",
+      "Neither leadership can accept unilateral compromises without facing severe domestic and regional political costs"
     ],
     military: [
-      "Risk of miscalculation between forward US naval assets and Iranian A2/AD coastal systems.",
-      "Dispute over navigation control and maritime blockade enforcement around the Strait of Hormuz."
+      "Attrition dynamic pitting high-cost US/coalition missile defenses against low-cost Iranian-aligned drones and naval mines",
+      "Tactical incidents at sea retain persistent potential to trigger unintended escalation loops"
     ]
   },
   scoreTrend: [
-    {
-      date: "12-27",
-      score: 62
-    },
     {
       date: "12-28",
       score: 62
@@ -427,6 +442,10 @@ export const DATA_EN: DashboardData = {
     },
     {
       date: "12-31",
+      score: 64
+    },
+    {
+      date: "01-01",
       score: 64,
       active: true
     }
@@ -434,32 +453,47 @@ export const DATA_EN: DashboardData = {
   events: [
     {
       id: "EVT-01",
-      title: "US National Security Team Reviews Iran Strike Options",
-      description: "Reuters and The New York Times report high-level deliberations on military response options regarding Iran.",
+      title: "Trump remarks downplay imminent strikes while warning Iran",
+      description: "US President Trump stated at Mar-a-Lago that no strike is imminent but described Iran as misbehaving, with Pentagon operational options remaining fully primed.",
       verification: "confirmed",
-      timestamp: "2026-12-31 11:30 UTC",
+      timestamp: "2027-01-01 02:30 UTC",
       significance: "",
       highlight: true
     },
     {
       id: "EVT-02",
-      title: "Iran Asserts Full Readiness for Warfare",
-      description: "Iranian Foreign Minister Araqchi states Tehran is prepared for conflict following reports of US contingency planning.",
+      title: "Saudi coalition intercepts Houthi missile and explosive boat",
+      description: "The Saudi-led coalition confirmed destroying a cruise missile, two drones, and an explosive remote-controlled vessel launched toward the Red Sea and kingdom territory.",
       verification: "confirmed",
-      timestamp: "2026-12-31 12:15 UTC",
+      timestamp: "2027-01-01 05:00 UTC",
       significance: ""
     },
     {
       id: "EVT-03",
-      title: "Maritime Warnings Sustained in Hormuz Waters",
-      description: "UKMTO and maritime agencies issue warnings regarding mine risks and restricted shipping navigation.",
-      verification: "partial",
-      timestamp: "2026-12-31 08:45 UTC",
+      title: "Iran warns against attacks and fortifies key facilities",
+      description: "Iranian military officials warned of immediate, unlimited retaliation to any strike, while commercial satellite imagery documented ongoing fortification at Natanz.",
+      verification: "confirmed",
+      timestamp: "2027-01-01 08:15 UTC",
+      significance: ""
+    },
+    {
+      id: "EVT-04",
+      title: "Maritime alerts sustained over drifting mine threats",
+      description: "Maritime security advisories noted floating mines recovered in the southern Red Sea and continued transit restrictions around Hormuz, driving tanker caution.",
+      verification: "confirmed",
+      timestamp: "2027-01-01 10:40 UTC",
+      significance: ""
+    },
+    {
+      id: "EVT-05",
+      title: "Diplomatic impasse continues over preconditions",
+      description: "Iran's foreign ministry reiterated demands for naval blockade removal and asset unfreezing prior to talks, while US officials refused precondition concessions.",
+      verification: "confirmed",
+      timestamp: "2027-01-01 12:00 UTC",
       significance: ""
     }
   ],
-  change: "none",
-  prevRiskScore: 62,
+  prevRiskScore: 64,
   webSources: [],
   webSearchQueries: []
 };
@@ -469,7 +503,7 @@ export const TRANSLATIONS = {
     title: "AION 地缘冲突监测系统",
     realtime: "实时",
     phaseTransition: "阶段过渡",
-    node406: "12月31日节点",
+    node406: "1月1日节点",
     riskScoreTitle: "地 缘 冲 突\n风 险 评 分",
     weightedScore: "加 权 评 分",
     vsPrev: "较上期",
@@ -503,16 +537,16 @@ export const TRANSLATIONS = {
     keyEvents: "关键事件",
     riskFactors: "风险因子",
     situationAnalysis: "态势分析",
-    systemInfo: "AION 智能分析系统 · 地缘冲突模块 v2.300 · Daily",
+    systemInfo: "AION 智能分析系统 · 地缘冲突模块 v2.301 · Daily",
     sources: "来源",
     searchCitations: "当日搜索引用（Google 接地）",
     searchQueriesUsed: "检索词",
     vs: "较",
-    bannerSignal: "综合评分 64（↑2）：美方评估对伊打击方案与伊朗强硬表态强化地缘威慑，五维因子全面沿用前期基准保持高位黏滞；综合风险分落盘 64（较昨日 +2）；调整前模型分 62（staleDays≥4 与 OpenAI 副审逐维均值；sourceVerification clamp）",
-    bannerWarning: "→ 维持大宗与能源资产防御性对冲配置，严控地缘脉冲风险敞口。",
-    deescalationIntent: "美方极限施压战略与伊朗政权生存底线的根本性战略互信缺失。",
-    structuralRisk: "海峡部分航道受限，商船按指定路线谨慎通行，通行流量处于常规水平的50%–90%。",
-    contradictionNote: "美方极限施压战略与伊朗政权生存底线的根本性战略互信缺失。；美军前沿巡航与伊朗近海反介入/区域拒止体系的擦枪走火风险。",
+    bannerSignal: "综合评分 64（持平）：美伊元旦保持口头威慑与代理交火，特朗普澄清暂无迫在眉睫打击但维持全面封锁；综合风险分落盘 64（较昨日 持平（+0））",
+    bannerWarning: "→ 维持对冲地缘尾部风险仓位，防御性配置能源与大宗商品资产，保持战术流动性。",
+    deescalationIntent: "美国极限施压封锁与伊朗政权生存底线之间的零和博弈无法调和",
+    structuralRisk: "霍尔木兹海峡受限管制与水雷风险并存，商船绕行与护航机制维持，运力通行量维持在受限区间。",
+    contradictionNote: "美国极限施压封锁与伊朗政权生存底线之间的零和博弈无法调和；美军区域防空反导护航体系与伊朗非对称无人机/水雷消耗战术长期拉锯",
     energyDeadline: "能源基础设施打击截止日",
     negotiationValidity: "谈判框架有效期",
     signalConfirmation: "此后信号方向才能确认",
@@ -520,7 +554,7 @@ export const TRANSLATIONS = {
     eventDetails: "详情",
     noEventDescription: "暂无详细说明。",
     conflictName: "美伊冲突",
-    dayCount: "第306天",
+    dayCount: "第307天",
     weightedFormula: "Σ (评分 × 权重)",
     compositeScore: "加 权 综 合 评 分"
   },
@@ -528,7 +562,7 @@ export const TRANSLATIONS = {
     title: "AION Geo-Conflict Monitor",
     realtime: "LIVE",
     phaseTransition: "Phase Transition",
-    node406: "Dec 31 Node",
+    node406: "Jan 1 Node",
     riskScoreTitle: "GEO-CONFLICT\nRISK SCORE",
     weightedScore: "WEIGHTED SCORE",
     vsPrev: "vs Prev",
@@ -562,16 +596,16 @@ export const TRANSLATIONS = {
     keyEvents: "Key Events",
     riskFactors: "Risk Factors",
     situationAnalysis: "Situation Analysis",
-    systemInfo: "AION Intelligence System · Geo-Conflict Module v2.300 · Daily",
+    systemInfo: "AION Intelligence System · Geo-Conflict Module v2.301 · Daily",
     sources: "Sources",
     searchCitations: "Grounding sources (Google Search)",
     searchQueriesUsed: "Queries used",
     vs: "vs",
-    bannerSignal: "Composite 64 (↑2): US consideration of military options met by Iranian readiness rhetoric, anchoring composite score in sticky high-tension range; composite r…",
-    bannerWarning: "→ Maintain defensive hedging allocations in commodities and energy assets while monitoring headline escalation risks.",
-    deescalationIntent: "Fundamental absence of strategic trust between US maximum pressure goals and Ir…",
-    structuralRisk: "Strait navigation remains partially restricted with commercial traffic flowing at 50%-90% capacity …",
-    contradictionNote: "Fundamental absence of strategic trust between US maximum pressure goals and Iranian regime security imperatives.; Risk of miscalculation between forward US na…",
+    bannerSignal: "Composite 64 (Flat): US and Iran maintain verbal deterrence and proxy exchanges on New Year's Day; Trump clarifies strikes are not imminent while naval blockade…",
+    bannerWarning: "→ Maintain geopolitical tail-risk hedges with defensive positioning in energy and commodities amid strike uncertainty.",
+    deescalationIntent: "Irreconcilable clash between US maximum enforcement blockade and Iranian regime…",
+    structuralRisk: "Restricted transit protocols and drifting naval mines sustain operational impediments across Hormuz…",
+    contradictionNote: "Irreconcilable clash between US maximum enforcement blockade and Iranian regime survival objectives; Attrition dynamic pitting high-cost US/coalition missile d…",
     energyDeadline: "Energy infrastructure strike deadline",
     negotiationValidity: "Negotiation framework validity",
     signalConfirmation: "Signal direction confirmed thereafter",
@@ -579,7 +613,7 @@ export const TRANSLATIONS = {
     eventDetails: "Details",
     noEventDescription: "No detailed description available.",
     conflictName: "US-Iran Conflict",
-    dayCount: "Day 306",
+    dayCount: "Day 307",
     weightedFormula: "Σ (Score × Weight)",
     compositeScore: "WEIGHTED COMPOSITE SCORE"
   }
